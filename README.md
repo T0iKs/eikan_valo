@@ -45,3 +45,28 @@
   /UI // 画面
   /Resources // 設定JSON、テーブル
   /Docs // 仕様・設計
+
+- **データ**: ScriptableObject + JSON（テーブル/バランス用）
+
+---
+
+## ロードマップ（初期）
+- **v0.1**: データモデル、練習→試合→日程進行の一本化、手動テスト
+- **v0.2**: 大会ブランケットとシード、試合ログの可視化
+- **v0.3**: 戦術プリセットとロール、能力伸び式の調整ツール
+- **v0.4**: UI/UX 基礎、セーブ/ロード、簡易チュートリアル
+
+---
+
+## 参考用 JSON 仕様（LLM/自動化向け）
+```json
+{
+"project": "Eikan VALO",
+"goal": "VALORANTの選手育成を栄冠ナイン風に実装",
+"engine": "Unity",
+"loop": ["練習計画", "編成/戦術", "試合シミュレーション", "大会進行", "成長/イベント"],
+"entities": ["Team", "Player", "CoachPolicy", "MatchSim", "Tournament"],
+"platforms": ["PC"],
+"save_format": "JSON"
+}
+
